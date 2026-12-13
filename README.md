@@ -1,199 +1,142 @@
+<div align="center">
 
-<!-- ================= PROFILE HEADER ================= -->
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=27&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AHMAD+SAWAS;Backend+Developer+%7C+PHP+%26+Laravel;Building+APIs+and+useful+web+products" alt="Typing introduction" />
 
-<h1 align="center">Hi, I'm Ahmad Sawas 👋</h1>
-
-<h3 align="center">
-  Backend Developer | PHP & Laravel Specialist
-</h3>
-
-<p align="center">
-  Building reliable web applications, scalable REST APIs,
-  and practical software solutions.
+<p>
+  <strong>Backend-focused Software Developer</strong><br/>
+  PHP · Laravel · REST APIs · MySQL
 </p>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/ahmad-sawas-168129454">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://ahmad-sawas.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-Explore-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://github.com/ahmadSawas-00">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/ahmadSawas-00?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmadSawas-00&style=flat-square&color=blue" alt="Profile Views"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=ahmadSawas-00&label=PROFILE%20VIEWS&color=0ea5e9&style=flat" alt="Profile views"/>
+
+</div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## The engineer behind the code
 
-## 👨‍💻 About Me
+I'm **Ahmad Sawas**, a fifth-year Computer Science student at **Ebla Private University** in Syria, focused on backend and full-stack web development.
 
-I'm Ahmad Sawas, a fifth-year Computer Science student at **Ebla Private University**, Syria, with a strong focus on Backend Web Development.
+My strongest area is building web applications with **PHP and Laravel**: designing application logic, creating RESTful APIs, working with relational databases, and organizing code into maintainable components.
 
-My primary specialization is **PHP and Laravel**, where I enjoy designing backend architectures, developing RESTful APIs, managing relational databases, and building practical web applications.
+I have built personal projects and completed practical training with a software company, including work on two training projects. Alongside my backend focus, I explore Python, data analysis, and introductory machine-learning projects.
 
-I have worked on personal projects and completed practical software development training, gaining experience in turning requirements into working applications.
+**What I bring to a team**
+- A backend-first mindset and a practical approach to solving problems.
+- Hands-on experience building web applications and API-driven features.
+- Care for readable code, database structure, and maintainability.
+- A willingness to learn, communicate, take feedback, and improve.
 
-I'm also exploring **Python, Data Analysis, and Machine Learning** through hands-on projects and continuous learning.
-
-### 🎯 What I Focus On
-
-- 🔹 Backend Development using PHP and Laravel.
-- 🔹 Designing and developing RESTful APIs.
-- 🔹 Database design and optimization.
-- 🔹 Building maintainable and scalable applications.
-- 🔹 Exploring Python and Machine Learning.
-- 🌍 Seeking remote opportunities with international development teams.
+> **Currently looking for:** junior / entry-level backend or Laravel developer opportunities, including remote roles with international teams.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+## Core technologies
 
-## 🛠️ Tech Stack & Technologies
+<div align="center">
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,mongodb,python,js,html,css,git,github,docker,postman&perline=6" alt="Technology icons: PHP, Laravel, MySQL, MongoDB, Python, JavaScript, HTML, CSS, Git, GitHub, Docker and Postman"/>
+</div>
 
-### 💻 Backend Development
+<details>
+<summary><strong>Technologies and areas I work with</strong></summary>
 
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Eloquent-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Eloquent ORM"/>
-</p>
+| Area | Technologies / concepts |
+|---|---|
+| Backend | PHP, Laravel, REST APIs, MVC, Eloquent ORM |
+| Databases | MySQL, MongoDB, database design and queries |
+| Programming & data | Python, NumPy, Pandas, introductory Machine Learning |
+| Frontend | JavaScript, HTML5, CSS3 |
+| Tools | Git, GitHub, Postman, Docker |
+| Engineering interests | SOLID principles, clean code, API design, application architecture |
 
-### 🗄️ Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-</p>
-
-### 🐍 Python & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-Basic%20Projects-8A2BE2?style=for-the-badge" alt="Machine Learning"/>
-</p>
-
-### 🌐 Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-### ⚙️ Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-</p>
+</details>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+## Selected work
 
-## 🚀 Featured Projects
+A selection of projects from my portfolio and GitHub. The portfolio contains additional project details and demonstrations.
 
-Here are some projects that represent my development journey and technical interests.
+### 01 — Lara_Rose
+**Web application · Portfolio project**
 
-### 🌹 1. Lara_Rose
+A personal web development project featured in my portfolio.
 
-A web development project featured in my portfolio.
+[Explore the project in my portfolio →](https://ahmad-sawas.onrender.com/)
 
-🔗 [Explore Lara_Rose](https://ahmad-sawas.onrender.com/)
+### 02 — Course Management
+**Web application · Portfolio project**
 
-### 📚 2. Course Management System
+A course-management application demonstrating my experience building structured application workflows.
 
-A course-management project demonstrating my application development experience.
+[Explore the project in my portfolio →](https://ahmad-sawas.onrender.com/)
 
-🔗 [Explore Course Management](https://ahmad-sawas.onrender.com/)
+### 03 — E-Commerce Laravel API
+**PHP · Laravel · Backend development**
 
-### 🛒 3. E-Commerce Laravel API
+A Laravel/PHP e-commerce API project and an example of my backend-focused development work.
 
-A PHP and Laravel project demonstrating my backend development work.
+[View the GitHub repository →](https://github.com/ahmadSawas-00/ecommerce-laravel-api)
 
-🔗 [View GitHub Repository](https://github.com/ahmadSawas-00/ecommerce-laravel-api)
-
-### 💼 More Projects
-
-Explore my portfolio to discover more of my development work.
-
-🔗 [Visit My Portfolio](https://ahmad-sawas.onrender.com/)
-
-🔗 [Explore All GitHub Repositories](https://github.com/ahmadSawas-00?tab=repositories)
+### More projects
+[GitHub repositories](https://github.com/ahmadSawas-00?tab=repositories) · [Portfolio](https://ahmad-sawas.onrender.com/)
 
 ---
 
-<!-- ================= EDUCATION ================= -->
+## Practical training
 
-## 🎓 Education & Certifications
-
-**B.Sc. in Computer Science**
-
-Ebla Private University – Syria
-
-2022 – Present
-
-**Certification:**
-
-Backend (Laravel) Training Program – Level 3
-
+**Backend (Laravel) Training Program — Level 3**  
 TEKNOVA Technical Company
 
----
-
-<!-- ================= GITHUB ACTIVITY ================= -->
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadSawas-00&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadSawas-00&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmadSawas-00&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+I completed practical backend training and worked on two projects during the training period. I can share further project details and my specific contributions when discussing the work.
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## Education
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, recruiters, and international teams.
-
-Whether it's backend development, Laravel projects, or new engineering opportunities, feel free to reach out.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmad-sawas-168129454">
-    <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Sawas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://ahmad-sawas.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-My%20Website-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/ahmadSawas-00">
-    <img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-<p align="center">
-  📍 Syria | 🌍 Open to Remote Opportunities
-</p>
+**Ebla Private University**  
+Computer Science — Fifth year
 
 ---
 
-<p align="center">
-  <b>Build with purpose. Learn continuously. Improve every day. 🚀</b>
-</p>
+## GitHub activity
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadSawas-00&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Ahmad's GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadSawas-00&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages"/>
+</div>
+
+---
+
+## Let's build something useful
+
+I'm open to connecting with engineering teams, recruiters, and developers working on web products, backend systems, and API-driven applications.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ahmad-sawas-168129454">
+  <img src="https://img.shields.io/badge/Message%20me%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn"/>
+</a>
+<a href="https://ahmad-sawas.onrender.com/">
+  <img src="https://img.shields.io/badge/Visit-my%20portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio"/>
+</a>
+
+<br/><br/>
+
+**Based in Syria · Open to remote opportunities**
+
+*Build with purpose. Keep learning. Make the next version better.*
+
+</div>
