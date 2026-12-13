@@ -46,7 +46,7 @@ I have built personal projects and completed practical training with a software 
 ## Core technologies
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,mongodb,python,js,html,css,git,github,docker,postman&perline=6" alt="Technology icons: PHP, Laravel, MySQL, MongoDB, Python, JavaScript, HTML, CSS, Git, GitHub, Docker and Postman"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,mongodb,python,tensorflow,sklearn,opencv,js,react,html,css,git,github,docker,postman&perline=8" alt="Technology icons: PHP, Laravel, MySQL, MongoDB, Python, TensorFlow, Scikit-learn, OpenCV, JavaScript, React, HTML, CSS, Git, GitHub, Docker and Postman"/>
 </div>
 
 <details>
@@ -57,7 +57,8 @@ I have built personal projects and completed practical training with a software 
 | Backend | PHP, Laravel, REST APIs, MVC, Eloquent ORM |
 | Databases | MySQL, MongoDB, database design and queries |
 | Programming & data | Python, NumPy, Pandas, introductory Machine Learning |
-| Frontend | JavaScript, HTML5, CSS3 |
+| AI & Machine Learning | TensorFlow, Scikit-learn, OpenCV, AI & LLM APIs |
+| Frontend | React, JavaScript, HTML5, CSS3 |
 | Tools | Git, GitHub, Postman, Docker |
 | Engineering interests | SOLID principles, clean code, API design, application architecture |
 
