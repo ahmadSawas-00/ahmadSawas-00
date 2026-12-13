@@ -68,49 +68,28 @@ I have built personal projects and completed practical training with a software 
 
 ## Selected work
 
-A selection of Laravel backend/web engineering and machine learning projects from my GitHub and portfolio.
+A selection of projects from my portfolio and GitHub. The portfolio contains additional project details and demonstrations.
 
-### 01 — LaraRose-API
-**PHP · Laravel · REST API · MySQL**
+### 01 — Lara_Rose
+**Web application · Portfolio project**
 
-A Laravel backend API project structured around clean MVC architecture, relational data modeling, and maintainable endpoints.
+A personal web development project featured in my portfolio.
 
-[View the GitHub repository →](https://github.com/ahmadSawas-00/LaraRose-API)
+[Explore the project in my portfolio →](https://ahmad-sawas.onrender.com/)
 
-### 02 — course-management-system
-**Laravel · Blade · Web Application**
+### 02 — Course Management
+**Web application · Portfolio project**
 
-A course-management application built with Laravel demonstrating structured workflows, entity relationships, and practical CRUD operations.
+A course-management application demonstrating my experience building structured application workflows.
 
-[View the GitHub repository →](https://github.com/ahmadSawas-00/course-management-system)
+[Explore the project in my portfolio →](https://ahmad-sawas.onrender.com/)
 
-### 03 — MyPortfolio
-**PHP · Web Portfolio**
+### 03 — E-Commerce Laravel API
+**PHP · Laravel · Backend development**
 
-My personal developer portfolio showcasing web engineering projects, technical skills, and live demos.
+A Laravel/PHP e-commerce API project and an example of my backend-focused development work.
 
-[View the GitHub repository →](https://github.com/ahmadSawas-00/MyPortfolio) · [Live Portfolio →](https://ahmad-sawas.onrender.com/)
-
-### 04 — ml-linear-regression-lab
-**Python · Scikit-learn · Simple & Multiple Linear Regression**
-
-Hands-on regression practice covering train/test splitting, feature coefficients, and model evaluation metrics (`R²`, `RMSE`).
-
-[View the GitHub repository →](https://github.com/ahmadSawas-00/ml-linear-regression-lab)
-
-### 05 — logistic-regression-practice
-**Python · Scikit-learn · Binary Classification**
-
-Practical binary classification workflow featuring `StandardScaler` preprocessing, probability prediction (`predict_proba`), and classification evaluation.
-
-[View the GitHub repository →](https://github.com/ahmadSawas-00/logistic-regression-practice)
-
-### 06 — decision-trees-practice
-**Python · Scikit-learn · Multiclass Classification**
-
-Multiclass classification implementation using decision trees, `max_depth` tuning against overfitting, and human-readable decision rules.
-
-[View the GitHub repository →](https://github.com/ahmadSawas-00/decision-trees-practice)
+[View the GitHub repository →](https://github.com/ahmadSawas-00/ecommerce-laravel-api)
 
 ### More projects
 [GitHub repositories](https://github.com/ahmadSawas-00?tab=repositories) · [Portfolio](https://ahmad-sawas.onrender.com/)
